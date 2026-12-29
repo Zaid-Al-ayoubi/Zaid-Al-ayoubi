@@ -1,32 +1,26 @@
-### 👋 Hi, I'm Zaid
+## 👋 Hi, I'm Zaid
 
-- 🤖 AI Engineer @ Watira.ai — building GenAI/RAG systems & audio ML pipelines
-- 🎓 AI & Data Science Student @ Al-Hussein Bin Talal University
-- 🚀 Recently built: RAG agent with Azure AI Search + Azure OpenAI
-- 🏅 McKinsey Forward Program Alumni | AWS Certified
-- 📍 Jordan | Open to Remote & Local Opportunities
+Junior AI Engineer in Amman, Jordan, building LLM/RAG applications and Python backends.
 
-## 🛠️ Tech Stack
+- 🎓 Data Science & AI graduate (2026), Al-Hussein Bin Talal University
+- 💼 AI Engineer (Trainee) at Watira AI, Jul–Oct 2026: built a RAG agent and extended it into agentic, adaptive, voice and image/OCR versions on Azure
+- 🔧 Building: a FastAPI + PostgreSQL platform backend (in development)
+- ☁️ AWS Cloud Practitioner Essentials + 10 hands-on Builder Labs · McKinsey Forward alumnus
+- 📍 Open to remote and local junior roles
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![SQL](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+### 🛠️ Tech
+**Languages & APIs:** Python, SQL, FastAPI, Flask, REST
+**GenAI:** Azure OpenAI, Azure AI Search, RAG, tool calling, Azure Speech, Whisper
+**ML:** PyTorch, scikit-learn, YOLOv8, OpenCV
+**Tools:** Git, AWS, PostgreSQL, Docker (working knowledge)
 
----
-
-## 🚀 Featured Projects
-
+### 🚀 Featured projects
 | Project | Description | Tech |
-|---------|-------------|------|
-| [Information Retrieval Engine](https://github.com/Zaid-Al-ayoubi/information-retrieval-engine) | Search engine with TF-IDF ranking & Soundex spell correction | Python, Scikit-learn |
-| [Monoalphabetic Cipher](https://github.com/Zaid-Al-ayoubi/monoalphabetic-cipher) | Desktop text encryption tool with GUI | Python, Tkinter |
-| [Emirati Voice Dataset Pipeline](https://github.com/YOUR_USERNAME/emirati-voice-dataset-pipeline) | End-to-end pipeline for building Gulf Arabic voice datasets for Azure Neural Voice training | Python, Whisper, Azure Speech |
+|---|---|---|
+| [HR Policy RAG Agent](https://github.com/Zaid-Al-ayoubi/RAG-system-) | RAG → agentic → adaptive (7 stages) → voice → image/OCR agent, with documented test cases | Python, Flask, Azure OpenAI, Azure AI Search |
+| [Arabic Voice Dataset Pipeline](https://github.com/Zaid-Al-ayoubi/Arabic-Voice-Dataset-Pipeline-for-Azure-Custom-Neural-Voice-Associated-with-Watira.ai-End-to-end-) | Prepares Gulf Arabic voice data for Azure Custom Neural Voice | Python, Whisper, pyannote |
+| [Real-Time Person Tracking](https://github.com/Zaid-Al-ayoubi/realtime-person-tracking) | Person detection and tracking prototype (webcam) | YOLOv8, ByteTrack, OpenCV |
+| [Information Retrieval Engine](https://github.com/Zaid-Al-ayoubi/information-retrieval-engine) | Search engine with TF-IDF ranking and Soundex spell correction | Python, scikit-learn |
 
----
-
-## 📫 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zaid-alayoubi-43b5b9292)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:zaidalayoubi432.contact@gmail.com)
+### 📫 Connect
+[LinkedIn](https://linkedin.com/in/zaid-alayoubi-43b5b9292) · zaidalayoubi432.contact@gmail.com
