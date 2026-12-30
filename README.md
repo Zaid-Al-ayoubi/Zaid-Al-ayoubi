@@ -18,7 +18,7 @@ Junior AI Engineer in Amman, Jordan, building LLM/RAG applications and Python ba
 | Project | Description | Tech |
 |---|---|---|
 | [HR Policy RAG Agent](https://github.com/Zaid-Al-ayoubi/RAG-system-) | RAG → agentic → adaptive (7 stages) → voice → image/OCR agent, with documented test cases | Python, Flask, Azure OpenAI, Azure AI Search |
-| [Arabic Voice Dataset Pipeline](https://github.com/Zaid-Al-ayoubi/Arabic-Voice-Dataset-Pipeline-for-Azure-Custom-Neural-Voice-Associated-with-Watira.ai-End-to-end-) | Prepares Gulf Arabic voice data for Azure Custom Neural Voice | Python, Whisper, pyannote |
+| [Arabic Voice Dataset Pipeline](https://github.com/Zaid-Al-ayoubi/Arabic-Voice-Dataset-Pipeline) | Prepares Gulf Arabic voice data for Azure Custom Neural Voice | Python, Whisper, pyannote |
 | [Real-Time Person Tracking](https://github.com/Zaid-Al-ayoubi/realtime-person-tracking) | Person detection and tracking prototype (webcam) | YOLOv8, ByteTrack, OpenCV |
 | [Information Retrieval Engine](https://github.com/Zaid-Al-ayoubi/information-retrieval-engine) | Search engine with TF-IDF ranking and Soundex spell correction | Python, scikit-learn |
 
