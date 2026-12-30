@@ -23,4 +23,4 @@ Junior AI Engineer in Amman, Jordan, building LLM/RAG applications and Python ba
 | [Information Retrieval Engine](https://github.com/Zaid-Al-ayoubi/information-retrieval-engine) | Search engine with TF-IDF ranking and Soundex spell correction | Python, scikit-learn |
 
 ### 📫 Connect
-[LinkedIn](https://linkedin.com/in/zaid-alayoubi-43b5b9292) · zaidalayoubi432.contact@gmail.com
+[LinkedIn](https://www.linkedin.com/in/zaid-alayoubi-/) · zaidalayoubi432.contact@gmail.com
